@@ -125,6 +125,19 @@ Postman and Open Collection request collections.
 - [Crossref Agency Types API](https://apis.io/collections/crossref/open-crossref-types-api/)
 - [Crossref Agency Works API](https://apis.io/collections/crossref/open-crossref-works-api/)
 
+#### Overlays (8)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Crossref Agency Api Phrasing Overlay](https://apis.io/overlays/crossref/crossref-agency-api-phrasing-overlay/)
+- [Crossref Funders Api Phrasing Overlay](https://apis.io/overlays/crossref/crossref-funders-api-phrasing-overlay/)
+- [Crossref Journals Api Phrasing Overlay](https://apis.io/overlays/crossref/crossref-journals-api-phrasing-overlay/)
+- [Crossref Licenses Api Phrasing Overlay](https://apis.io/overlays/crossref/crossref-licenses-api-phrasing-overlay/)
+- [Crossref Members Api Phrasing Overlay](https://apis.io/overlays/crossref/crossref-members-api-phrasing-overlay/)
+- [Crossref Prefixes Api Phrasing Overlay](https://apis.io/overlays/crossref/crossref-prefixes-api-phrasing-overlay/)
+- [Crossref Types Api Phrasing Overlay](https://apis.io/overlays/crossref/crossref-types-api-phrasing-overlay/)
+- [Crossref Works Api Phrasing Overlay](https://apis.io/overlays/crossref/crossref-works-api-phrasing-overlay/)
+
 #### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
@@ -164,24 +177,23 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://www.crossref.org/)
 - [Documentation](https://www.crossref.org/documentation/)
 - [Blog](https://www.crossref.org/blog/)
-- [Terms of service](https://www.crossref.org/operations-and-sustainability/terms/)
 - [GitHub](https://github.com/CrossRef)
 - [Status](https://status.crossref.org/)
 
 ## API Evangelist rating
 
-**Kin Score 32.3** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 35.6** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 53.6 |
+| Discoverability | 73.2 |
+| Contract quality | 58.3 |
 | Contract governance | 27.3 |
-| Operational transparency | 26.3 |
-| Developer ergonomics | 21.4 |
-| Access clarity | 7.9 |
+| Operational transparency | 35.7 |
+| Developer ergonomics | 23.8 |
+| Access clarity | 6.4 |
 
-**Agent readiness 17.8** — agent-aware
+**Agent readiness 17.0** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -204,6 +216,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 16.7** — Education & Research
 
